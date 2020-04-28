@@ -1,4 +1,8 @@
 # Welcome to the INFO3602-Project-Group-9 wiki!
+**View Live Site Here**: https://ferishak.sgedu.site/
+
+***
+
 
 
 
@@ -76,6 +80,20 @@ SiteGround is a web hosting company that was created 16 years ago that provides 
 *          Supports PHP 7.3
 *          Affordable prices
 *          Website Backup and migration
+
+***
+
+### Accessibility
+
+![Accessibility](https://i.ibb.co/f4J7c5v/table.png)
+
+
+
+***
+### Browser and Device Support
+
+![supported_devices](https://i.ibb.co/9bnswn8/support.png)
+
 
 ***
 
