@@ -36,6 +36,27 @@ Some of the website’s functionalities include:
 
 ***
 
+### Screenshots
+
+**Desktop View**
+![Desktop View](https://i.ibb.co/MgQ53Mg/FKL-Fitness.png)
+
+**Post Page**
+![Post Page](https://i.ibb.co/Bg57ZrK/articles.png)
+
+**Comment Section**
+
+![Comment_Section](https://i.ibb.co/gr9tTXq/Comments.png)
+
+
+**Mobile View**
+
+![Mobile_View](https://i.ibb.co/X8Zn01S/FKL-Fitness-mobile.png)
+
+
+
+***
+
 
 ### Hosting
 
